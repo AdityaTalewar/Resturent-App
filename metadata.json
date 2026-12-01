@@ -1,0 +1,6 @@
+{
+  "name": "TiffinDash",
+  "description": "Artisanal tiffin delivery service with choreographed animations, real-time order and driver map tracking, loyalty rewards, subscriptions, digital wallets, multi-language support, and customer support chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
